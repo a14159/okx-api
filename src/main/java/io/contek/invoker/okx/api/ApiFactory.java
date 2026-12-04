@@ -32,7 +32,7 @@ public final class ApiFactory {
                   .setWriteTimeout(Duration.ofMillis(1000))
                   .build())
           .setWebSocketContext(
-              WebSocketContext.forBaseUrl("wss://ws.okx.com:8443", Duration.ofSeconds(0)))
+              WebSocketContext.forBaseUrl("wss://ws.okx.com", Duration.ofSeconds(0)))
           .build();
 
   public static final ApiContext AWS_NET_CONTEXT =
@@ -51,7 +51,7 @@ public final class ApiFactory {
           ApiContext.newBuilder()
                   .setRestContext(RestContext.forBaseUrl("https://www.okx.com"))
                   .setWebSocketContext(
-                          WebSocketContext.forBaseUrl("wss://wspap.okx.com:8443", Duration.ofSeconds(0)))
+                          WebSocketContext.forBaseUrl("wss://wspap.okx.com", Duration.ofSeconds(0)))
                   .build();
 
   private final ApiContext context;

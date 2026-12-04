@@ -52,7 +52,7 @@ final class WebSocketMessageParser extends WebSocketTextMessageParser {
     return switch (event) {
       case _subscribe, _unsubscribe -> toSubscriptionMessage(obj);
       case _conn_cnt -> toConnCntMessage(obj);
-      case _login, _error -> toGeneralResponse(obj);
+      case _login, _error, _notice -> toGeneralResponse(obj);
       default -> throw new IllegalArgumentException(event);
     };
   }

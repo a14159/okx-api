@@ -20,4 +20,6 @@ public final class WebSocketInboundKeys {
   public static final String _unsubscribe = "unsubscribe";
 
   public static final String _conn_cnt = "channel-conn-count";
+
+  public static final String _notice = "notice";
 }

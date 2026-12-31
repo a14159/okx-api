@@ -7,6 +7,9 @@ public class _Instrument {
 
   public String instType;
   public String instId;
+  public String instFamily;
+  /** Trading fee group, to be matched with {@link _FeeRateGroup#groupId} of the same instType. */
+  public String groupId;
   public String uly;
   public String category;
   public String baseCcy;
